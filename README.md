@@ -17,7 +17,7 @@ Técnico de soporte con perfil de desarrollo y casi 5 años de experiencia en IT
 - 🔧 Técnico Especialista de Soporte a Usuarios N1/N2 y **key user** en la implantación de un sistema de gestión de almacén (SGA).
 - 💻 Back end en **Java**, webs a medida y apps Android.
 - 🏠 Tengo un **homelab** con CasaOS donde despliego y pruebo mis proyectos.
-- 🎓 Formación en Sistemas, Desarrollo Web/Multiplataforma y centrándome en automatizaciones con inteligencia artificial (Claude Code) .
+- 🎓 Formación en Sistemas, Desarrollo Web/Multiplataforma y centrándome en automatizaciones con inteligencia artificial (Claude Code).
 - 📫 Disponible para proyectos.
 
 ## 💻 Tecnologías
@@ -38,18 +38,18 @@ Técnico de soporte con perfil de desarrollo y casi 5 años de experiencia en IT
 
 | Proyecto | Descripción |
 |---|---|
-| 📦 Implantación de un SGA | Key user: incidencias y manuales de soporte, automatizaciones con IA y analisis de riesgo de negocio |
+| 📦 Implantación de un SGA | Key user: incidencias y manuales de soporte, automatizaciones con IA y análisis de riesgo de negocio |
 | 📲 App móvil multiplataforma | Android e iOS con back end en servidor propio |
 | 🏠 Homelab con CasaOS | Conocimientos de construcción y mantenimiento de infraestructuras |
-| 🌐 Webs a medida |
+| 🌐 Webs a medida | Webs completas y adaptadas a móvil para negocios y clientes freelance, del diseño a la publicación |
 
 👉 Más detalles en mi [portfolio](https://roberto331.github.io/portfolio/).
 
 ## 📊 Estadísticas de GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Roberto331&show_icons=true&theme=github_dark&hide_border=true&locale=es" alt="Estadísticas"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Roberto331&layout=compact&theme=github_dark&hide_border=true&locale=es" alt="Lenguajes"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Roberto331&theme=github_dark" alt="Estadísticas"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Roberto331&theme=github_dark" alt="Lenguajes"/>
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Roberto331&theme=github-dark-blue&hide_border=true&locale=es" alt="Racha"/>
