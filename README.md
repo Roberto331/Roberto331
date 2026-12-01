@@ -17,8 +17,8 @@ Técnico de soporte con perfil de desarrollo y casi 5 años de experiencia en IT
 - 🔧 Técnico Especialista de Soporte a Usuarios N1/N2 y **key user** en la implantación de un sistema de gestión de almacén (SGA).
 - 💻 Back end en **Java**, webs a medida y apps Android.
 - 🏠 Tengo un **homelab** con CasaOS donde despliego y pruebo mis proyectos.
-- 🎓 Formación en Sistemas Microinformáticos y Redes (CIFP A Carballeira) y Desarrollo de Aplicaciones Web (HACK A BOSS).
-- 📫 Disponible para proyectos freelance.
+- 🎓 Formación en Sistemas, Desarrollo Web/Multiplataforma y centrándome en automatizaciones con inteligencia artificial (Claude Code) .
+- 📫 Disponible para proyectos.
 
 ## 💻 Tecnologías
 
@@ -38,11 +38,10 @@ Técnico de soporte con perfil de desarrollo y casi 5 años de experiencia en IT
 
 | Proyecto | Descripción |
 |---|---|
-| 📱 App kiosco para tablets | App Android que abre una web a pantalla completa en tablets de almacén |
-| 📦 Implantación de un SGA | Key user desde el primer día: configuración, incidencias y manual de soporte |
+| 📦 Implantación de un SGA | Key user: incidencias y manuales de soporte, automatizaciones con IA y analisis de riesgo de negocio |
 | 📲 App móvil multiplataforma | Android e iOS con back end en servidor propio |
-| 🏠 Homelab con CasaOS | Servicios autoalojados en contenedores |
-| 🌐 Webs a medida | Webs completas para clientes freelance |
+| 🏠 Homelab con CasaOS | Conocimientos de construcción y mantenimiento de infraestructuras |
+| 🌐 Webs a medida |
 
 👉 Más detalles en mi [portfolio](https://roberto331.github.io/portfolio/).
 
