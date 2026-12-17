@@ -12,13 +12,16 @@
 
 ```java
 public class RobertoGonzalez {
-    String rol         = "Técnico de Sistemas & Desarrollador";
-    String ubicacion   = "Ourense, Galicia";
-    String experiencia = "Casi 5 años en IT";
-    String[] hago      = { "Soporte a usuarios N1/N2", "Key user de un SGA", "Backend en Java", "Webs a medida", "Apps Android/iOS" };
-    String homelab     = "Servidor propio con CasaOS donde despliego y pruebo mis proyectos";
-    String ahora       = "Automatizaciones con IA (Claude Code)";
-    boolean disponible = true; // para proyectos
+    String rol       = "Técnico de Sistemas & Desarrollador";
+    String ubicacion = "Ourense, Galicia";
+    String[] hago    = {
+        "Soporte a usuarios N1/N2",
+        "Key user de un SGA",
+        "Backend en Java",
+        "Webs a medida",
+        "Apps Android e iOS"
+    };
+    String homelab   = "Servidor propio con CasaOS y Docker";
 }
 ```
 
@@ -42,9 +45,9 @@ public class RobertoGonzalez {
 | | Proyecto | Descripción |
 |---|---|---|
 | 🌐 | **[Portfolio](https://roberto331.github.io/portfolio/)** · [código](https://github.com/Roberto331/portfolio) | Web en HTML, CSS y JS sin dependencias: intro de terminal, `sobre-mi.java` ejecutable y un minijuego 2D para entrar a cada proyecto y probar su demo. |
-| 📦 | **Implantación de un SGA** | Key user: incidencias y manuales de soporte, automatizaciones con IA y análisis de riesgo de negocio. |
+| 📦 | **Implantación de un SGA** | Key user desde el inicio: configuración, incidencias y manuales de soporte. |
 | 📲 | **App móvil multiplataforma** | Android e iOS con back end en servidor propio. |
 | 🏠 | **Homelab con CasaOS** | Construcción y mantenimiento de infraestructura propia con contenedores Docker. |
 | 🖥️ | **Webs a medida** | Webs completas y adaptadas a móvil para negocios, del diseño a la publicación. |
 
-<p align="center"><sub>👉 Demos interactivas de cada proyecto en mi <a href="https://roberto331.github.io/portfolio/">portfolio</a> · <code>$ echo "¿hablamos?" | mail roberto.gonzalez.fernandes@gmail.com</code></sub></p>
+<p align="center"><sub>👉 Demos interactivas de cada proyecto en mi <a href="https://roberto331.github.io/portfolio/">portfolio</a></sub></p>
