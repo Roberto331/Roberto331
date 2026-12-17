@@ -2,42 +2,34 @@
   <img src="banner.svg" alt="Roberto González · Técnico de Sistemas & Desarrollador · Ourense" width="100%">
 </a>
 
-<p align="center">
-  <a href="https://roberto331.github.io/portfolio/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=e5a85c" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/roberto-gonz%C3%A1lez-b0801a178/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=e5a85c" alt="LinkedIn"></a>
-  <a href="mailto:roberto.gonzalez.fernandes@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=e5a85c" alt="Email"></a>
+<h1 align="center">Hola 👋, soy Roberto González</h1>
+<h3 align="center">Técnico de Sistemas & Desarrollador en Ourense</h3>
+
+- 🔭 Ahora mismo: **key user SGA** y soporte IT N1/N2
+- 🌐 Mi portfolio: **[roberto331.github.io/portfolio](https://roberto331.github.io/portfolio/)**
+- 🧩 Proyectos: **webs a medida**, **apps Android e iOS** y mi **homelab** con CasaOS + Docker
+- 💬 Pregúntame sobre **Java**, **sistemas** y **redes**
+- 📫 Contacto: **roberto.gonzalez.fernandes@gmail.com**
+
+<h3 align="left">Conecta conmigo:</h3>
+<p align="left">
+  <a href="https://www.linkedin.com/in/roberto-gonz%C3%A1lez-b0801a178/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
+  <a href="mailto:roberto.gonzalez.fernandes@gmail.com" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/gmail/gmail-icon.svg" alt="Email" height="30" width="40" /></a>
+  <a href="https://roberto331.github.io/portfolio/" target="blank"><img align="center" src="https://www.vectorlogo.zone/logos/google_chrome/google_chrome-icon.svg" alt="Portfolio" height="30" width="40" /></a>
 </p>
 
-### 💫 Sobre mí
-
-```java
-public class RobertoGonzalez {
-    String rol       = "Técnico de Sistemas & Desarrollador";
-    String ubicacion = "Ourense, Galicia";
-    String[] hago    = {
-        "Soporte a usuarios N1/N2",
-        "Key user SGA",
-        "Backend en Java",
-        "Webs a medida",
-        "Apps Android e iOS"
-    };
-    String homelab   = "CasaOS + Docker";
-}
-```
-
-### 🧰 Tecnologías
-
-<p>
-  <img src="https://img.shields.io/badge/Java-000?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java">
-  <img src="https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript">
-  <img src="https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5">
-  <img src="https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3">
-  <img src="https://img.shields.io/badge/SQL-000?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL">
-  <img src="https://img.shields.io/badge/Android-000?style=for-the-badge&logo=android&logoColor=3DDC84" alt="Android">
-  <img src="https://img.shields.io/badge/Linux-000?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux">
-  <img src="https://img.shields.io/badge/Docker-000?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker">
-  <img src="https://img.shields.io/badge/Windows-000?style=for-the-badge&logo=windows&logoColor=0078D6" alt="Windows">
-  <img src="https://img.shields.io/badge/Git-000?style=for-the-badge&logo=git&logoColor=F05032" alt="Git">
+<h3 align="left">Lenguajes y herramientas:</h3>
+<p align="left">
+  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
+  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="SQL" width="40" height="40"/></a>
+  <a href="https://developer.android.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="Android" width="40" height="40"/></a>
+  <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="40" height="40"/></a>
+  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40"/></a>
+  <a href="https://www.microsoft.com/windows" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows8/windows8-original.svg" alt="Windows" width="40" height="40"/></a>
 </p>
 
 ### 🚀 Proyectos destacados
@@ -47,7 +39,5 @@ public class RobertoGonzalez {
 | 🌐 | **[Portfolio](https://roberto331.github.io/portfolio/)** · [código](https://github.com/Roberto331/portfolio) | Web en HTML, CSS y JS sin dependencias: intro de terminal, `sobre-mi.java` ejecutable y un minijuego 2D para entrar a cada proyecto y probar su demo. |
 | 📦 | **Implantación de un SGA** | Key user desde el inicio: configuración, incidencias y manuales de soporte. |
 | 📲 | **App móvil multiplataforma** | Android e iOS con back end en servidor propio. |
-| 🏠 | **Homelab con CasaOS** | Construcción y mantenimiento de infraestructura propia con contenedores Docker. |
+| 🏠 | **Homelab con CasaOS** | Infraestructura propia con contenedores Docker. |
 | 🖥️ | **Webs a medida** | Webs completas y adaptadas a móvil para negocios, del diseño a la publicación. |
-
-<p align="center"><sub>👉 Demos interactivas de cada proyecto en mi <a href="https://roberto331.github.io/portfolio/">portfolio</a></sub></p>
