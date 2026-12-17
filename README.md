@@ -2,7 +2,7 @@
   <img src="banner.svg" alt="Roberto González · Técnico de Sistemas & Desarrollador · Ourense" width="100%">
 </a>
 
-<h1 align="center">Hola 👋, soy Roberto González</h1>
+<h1 align="center">Hola, soy Roberto González</h1>
 <h3 align="center">Técnico de Sistemas & Desarrollador en Ourense</h3>
 
 - 🔭 Ahora mismo: **key user SGA** y soporte IT N1/N2
