@@ -21,7 +21,7 @@ public class RobertoGonzalez {
         "Webs a medida",
         "Apps Android e iOS"
     };
-    String homelab   = "Servidor propio con CasaOS y Docker";
+    String homelab   = "CasaOS + Docker";
 }
 ```
 
