@@ -16,7 +16,7 @@ public class RobertoGonzalez {
     String ubicacion = "Ourense, Galicia";
     String[] hago    = {
         "Soporte a usuarios N1/N2",
-        "Key user de un SGA",
+        "Key user SGA",
         "Backend en Java",
         "Webs a medida",
         "Apps Android e iOS"
